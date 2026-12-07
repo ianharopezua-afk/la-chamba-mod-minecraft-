@@ -23,13 +23,11 @@ jobs:
           gradle-version: '8.12'
 
       - name: Construir archivo JAR
-        run: |
-          cd la-chamba
-          gradle build
-
+        working-directory: ./la-chamba
+        run: gradle build
 
       - name: Guardar el JAR listo
         uses: actions/upload-artifact@v4
         with:
           name: Mod-La-Chamba
-           path: la-chamba/build/libs/*.jar
+          path: la-chamba/build/libs/*.jar
