@@ -1,0 +1,24 @@
+LA CHAMBA - mod Fabric para Minecraft 26.3 (Java 25)
+
+1) Instala JDK 25 (Temurin) y verifica con: java -version
+2) Doble clic en construir.bat  (o: gradlew.bat build)
+3) Jar final: build\libs\lachamba-1.0.0.jar  (NO el -sources)
+4) Copialo a .minecraft\mods junto con Fabric API 0.165.0+26.3 (o mas reciente)
+   y Fabric Loader 0.20.1+.
+
+Probar en desarrollo: gradlew.bat runClient
+En el juego: /summon lachamba:job_application ~ ~ ~20
+
+Textura: src/main/resources/assets/lachamba/textures/entity/job_application.png (384x512, ya incluida)
+Sonido propio: ver src/main/resources/assets/lachamba/sounds/LEEME.txt
+
+Si hay errores de compilacion, los 4 puntos probables:
+ - import de CameraRenderState / campo pos (JobApplicationRenderer)
+ - import CreativeModeTabEvents (ModItems)
+ - FULL_BRIGHT (JobApplicationRenderer)
+ - velocidad CHASE_SPEED_ATTRIBUTE (JobApplicationEntity)
+
+OPCION SIN INSTALAR NADA (GitHub):
+ 1) Crea un repositorio en github.com y sube TODO el contenido de esta carpeta (incluida .github).
+ 2) Pestana Actions > "Construir La Chamba" > espera el check verde.
+ 3) Abre la ejecucion y descarga "lachamba-jar" (contiene el .jar).

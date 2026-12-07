@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "lachamba",
+  "version": "${version}",
+  "name": "La Chamba",
+  "description": "Algo te ofrece un empleo. No lo mires.",
+  "authors": ["Tu nombre"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.lachamba.LaChamba"],
+    "client": ["com.lachamba.client.LaChambaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "job_application.alert": {
+    "subtitle": "subtitles.lachamba.job_application.alert",
+    "sounds": [
+      { "name": "minecraft:entity.enderman.stare", "type": "event" }
+    ]
+  }
+}

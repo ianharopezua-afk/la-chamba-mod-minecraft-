@@ -1,0 +1,1 @@
+Pon aqui tu alert.ogg (Ogg Vorbis mono) y edita sounds.json
